@@ -21,7 +21,7 @@ O notebook responde **apenas com base nas fontes que eu selecionei**, mostra de 
 
 Escolhi fontes em **formatos diferentes** (artigos científicos, documentação oficial, guias técnicos, vídeos do YouTube e um relatório do Deep Research) e **em inglês e português**.
 
-📸 Lista de fontes no notebook: [`prints/fontes-do-notebook.png`](prints/fontes-do-notebook.png)
+📸 Lista de fontes no notebook: [`fontes-do-notebook.png`](fontes-do-notebook.png)
 
 ### Artigos científicos (arXiv)
 
@@ -113,12 +113,12 @@ Ele também observou que, em modelos de raciocínio (como DeepSeek-R1 e Qwen2.5)
 
 📸 Prints:
 
-- Resposta com o painel da citação aberto: [`prints/pergunta-1-chat.png`](prints/pergunta-1-chat.png)
-- Ao clicar na citação, o notebook abre a fonte com o trecho usado destacado (aqui, a seção *Few-Shot Prompting* do artigo arXiv:2402.07927): [`prints/pergunta-1-citacao-arxiv.png`](prints/pergunta-1-citacao-arxiv.png)
+- Resposta com o painel da citação aberto: [`pergunta-1-chat.png`](pergunta-1-chat.png)
+- Ao clicar na citação, o notebook abre a fonte com o trecho usado destacado (aqui, a seção *Few-Shot Prompting* do artigo arXiv:2402.07927): [`pergunta-1-citacao-arxiv.png`](pergunta-1-citacao-arxiv.png)
 
-![Pergunta 1 com citação](prints/pergunta-1-chat.png)
+![Pergunta 1 com citação](pergunta-1-chat.png)
 
-![Citação aberta na fonte original](prints/pergunta-1-citacao-arxiv.png)
+![Citação aberta na fonte original](pergunta-1-citacao-arxiv.png)
 
 ---
 
@@ -142,9 +142,9 @@ O notebook gerou 5 exemplos de prompts completos, cada um aplicando uma técnica
 
 > **Observação:** nesta resposta, todas as citações vieram do relatório do Deep Research, que funciona como um resumo consolidado das outras fontes. Na pergunta 1, as citações se espalharam por 8 fontes diferentes.
 
-📸 Print: [`prints/pergunta-2-chat.png`](prints/pergunta-2-chat.png)
+📸 Print: [`pergunta-2-chat.png`](pergunta-2-chat.png)
 
-![Pergunta 2 com citação](prints/pergunta-2-chat.png)
+![Pergunta 2 com citação](pergunta-2-chat.png)
 
 ---
 
@@ -152,12 +152,12 @@ O notebook gerou 5 exemplos de prompts completos, cada um aplicando uma técnica
 
 | Material | Arquivo / link |
 |---|---|
-| Mapa mental | [`materiais/mapa-mental.png`](materiais/mapa-mental.png) · [abrir no notebook](https://notebooklm.link.google/H4jRlwlp036K) |
-| Slides: *Arquitetura de Engenharia de Prompt: Do Rascunho Artesanal à Escala Empresarial* (15 slides) | [`materiais/slides-arquitetura-de-engenharia-de-prompt.pdf`](materiais/slides-arquitetura-de-engenharia-de-prompt.pdf) |
-| Resumo em áudio (podcast, ~24 min): *O fim da engenharia de prompt artesanal* | [`materiais/resumo-em-audio-o-fim-da-engenharia-de-prompt-artesanal.m4a`](materiais/resumo-em-audio-o-fim-da-engenharia-de-prompt-artesanal.m4a) |
+| Mapa mental | [`mapa-mental.png`](mapa-mental.png) · [abrir no notebook](https://notebooklm.link.google/H4jRlwlp036K) |
+| Slides: *Arquitetura de Engenharia de Prompt: Do Rascunho Artesanal à Escala Empresarial* (15 slides) | [`slides-arquitetura-de-engenharia-de-prompt.pdf`](slides-arquitetura-de-engenharia-de-prompt.pdf) |
+| Resumo em áudio (podcast, ~24 min): *O fim da engenharia de prompt artesanal* | [`resumo-em-audio-o-fim-da-engenharia-de-prompt-artesanal.m4a`](resumo-em-audio-o-fim-da-engenharia-de-prompt-artesanal.m4a) |
 | Guia de estudos interativo: *Engenharia de Prompt Enterprise*, com mapa mental, flashcards e quiz | [abrir no notebook](https://notebooklm.link.google/7XfppPCKVzEs) |
 
-![Mapa mental](materiais/mapa-mental.png)
+![Mapa mental](mapa-mental.png)
 
 ---
 
